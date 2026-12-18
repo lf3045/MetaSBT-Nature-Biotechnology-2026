@@ -24,7 +24,7 @@ Schrader 等人在 *Science Advances* 发表的研究，把这个问题放到了
 
 图 2 可以按 A/B、C、D–F 的顺序看。A、B 标出了过去约一亿年中较集中的转座子增量，显著的活动集中在约 **7500 万到 4500 万年前**，跨过约 **6600 万年前**的白垩纪—古近纪界线。C 换了一套证据：依据覆盖 **277 个现生属、约占当时公认蚂蚁属 81%** 的系统树，许多较低分类层级的谱系出现在约 **6600 万到 3500 万年前**。前者看转座子序列增加，后者看谱系出现，不能拿一条曲线代替另一条。
 
-![原论文图2：转座子扩增与谱系出现的时间对照](https://www.science.org/cms/10.1126/sciadv.aee0306/asset/5ea781ed-9ad1-4cac-91f6-25d16e346d41/assets/images/large/sciadv.aee0306-f2.jpg)
+![原论文图2：转座子扩增与谱系出现的时间对照](https://raw.githubusercontent.com/lf3045/MetaSBT-Nature-Biotechnology-2026/main/articles/ant-transposons/images/fig02.jpg)
 
 原论文图 2：Schrader 等，*Science Advances*，2026，[DOI](https://doi.org/10.1126/sciadv.aee0306)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，原图未改动。图中 Ma 表示百万年前；D–F 比较古老分支与其后代。
 
@@ -38,7 +38,7 @@ D–F 的检验把目光放到约 6600 万年前已经存在的系统树分支�
 
 逐一比较时，关联集中在嗅觉受体（OR）、味觉受体（GR）、细胞色素 P450（CyP450）和 M1 氨肽酶（PepM1）几个家族。包括参与发育调控的 HOX 蛋白等其余八个家族，没有出现同样的显著关联。换句话说，**不是基因组多了多少转座子，所有基因家族就按同一比例变大**。
 
-![原论文图3：转座子与基因家族及局部序列环境](https://www.science.org/cms/10.1126/sciadv.aee0306/asset/6ffc4eda-25e9-4892-b39f-7e65c7c8a7e0/assets/images/large/sciadv.aee0306-f3.jpg)
+![原论文图3：转座子与基因家族及局部序列环境](https://raw.githubusercontent.com/lf3045/MetaSBT-Nature-Biotechnology-2026/main/articles/ant-transposons/images/fig03.jpg)
 
 原论文图 3：Schrader 等，*Science Advances*，2026，[DOI](https://doi.org/10.1126/sciadv.aee0306)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，原图未改动。建议对照 E、F：前者汇总家族成员，后者把成串与分散的拷贝拆开。
 
@@ -54,7 +54,7 @@ D–F 的检验把目光放到约 6600 万年前已经存在的系统树分支�
 
 在超过 2.5 Mb 的组装片段中，作者用变点模型识别连续富集区，称作“转座子岛”。不同物种中，识别到的数目从 **0 到 44** 不等，平均约 **20 个**；有些范围很小，有些近乎贯穿很长的染色体区段。部分岛与预测的着丝粒位置重叠。在 16 份染色体级蚂蚁组装中，岛的数目与染色体数相关，研究报告的 PGLS 调整后 R² 为 **0.56**。不过，富含重复的地方本来就容易组装断裂，组装中看不到完整的岛，不等于生物学上没有。
 
-![原论文图4：蚂蚁基因组的转座子岛与区段演化](https://www.science.org/cms/10.1126/sciadv.aee0306/asset/bf6a7ab5-356d-4d9b-93e6-7c2a3e67da8e/assets/images/large/sciadv.aee0306-f4.jpg)
+![原论文图4：蚂蚁基因组的转座子岛与区段演化](https://raw.githubusercontent.com/lf3045/MetaSBT-Nature-Biotechnology-2026/main/articles/ant-transposons/images/fig04.jpg)
 
 原论文图 4：Schrader 等，*Science Advances*，2026，[DOI](https://doi.org/10.1126/sciadv.aee0306)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，原图未改动。A 看整体分布，C 看具体染色体，D–F 比较不同区段的基因演化。
 
