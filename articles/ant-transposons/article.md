@@ -12,7 +12,11 @@ Schrader 等人在 *Science Advances* 发表的研究，把这个问题放到了
 
 注释下来，转座子平均占蚂蚁基因组的 **28%**。研究中最低的一种约为 **8%**，约 195 Mb 的组装里有 17 Mb；最高的一种约为 **53%**，595 Mb 里有约 318 Mb。转座子序列总量与基因组大小的 Pearson 相关系数为 **0.90**。这个数字说明它们是基因组大小差异的重要组成部分，但转座子序列本来就是基因组总长度的一部分，这个相关本身不告诉我们它们是否促进了演化创新。
 
-真正把问题推到演化层面的，是图 1 后两个面板：比较单位是**亚科**，而不是把 163 个物种当作 163 次独立的演化。作者用系统发育广义最小二乘回归（PGLS）考虑亚科间的亲缘关系。平均转座子占比与现存已描述的属数、种数都呈正相关，调整后 R² 分别约为 **0.29 和 0.36**。不过，已描述的物种数还受采集和分类研究程度影响；它也不是某条分支的物种形成速率。[查看论文图 1](https://www.science.org/doi/10.1126/sciadv.aee0306#fig1)
+真正把问题推到演化层面的，是图 1 后两个面板：比较单位是**亚科**，而不是把 163 个物种当作 163 次独立的演化。作者用系统发育广义最小二乘回归（PGLS）考虑亚科间的亲缘关系。平均转座子占比与现存已描述的属数、种数都呈正相关，调整后 R² 分别约为 **0.29 和 0.36**。不过，已描述的物种数还受采集和分类研究程度影响；它也不是某条分支的物种形成速率。
+
+![原论文图1C、D：蚂蚁亚科的转座子占比与已描述属数、种数](https://raw.githubusercontent.com/lf3045/MetaSBT-Nature-Biotechnology-2026/main/articles/ant-transposons/images/fig01_cd.png)
+
+原论文图 1C、D：每个点代表一个蚂蚁亚科。Schrader 等，*Science Advances*，2026，[DOI](https://doi.org/10.1126/sciadv.aee0306)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。从[完整原图 1](https://www.science.org/cms/10.1126/sciadv.aee0306/asset/24d8bb43-74f3-4e3e-bbe0-34b43c6371b4/assets/images/large/sciadv.aee0306-f1.jpg)裁出数据面板，未重绘，不包含图 1A 的照片。
 
 ## 02｜先看时间：转座子增加和谱系扩张并非只在今天碰巧同时出现
 
@@ -71,4 +75,4 @@ D–F 的检验把目光放到约 6600 万年前已经存在的系统树分支�
 ## 论文与图源
 
 - Schrader L, Rinke JL, Errbii M, et al. *Transposable elements as evolutionary catalysts of ant macrodiversity*. *Science Advances* 12, eaee0306 (2026)。[期刊正式版](https://doi.org/10.1126/sciadv.aee0306)｜[PMC 全文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13600161/)。
-- 图 2–4 使用期刊原图，附图号、作者与 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可链接。原图 1 包含另外署名的照片，本稿只链接原文。
+- 图 2–4 使用期刊原图；图 1 仅使用裁切的 C、D 数据面板。图号、作者与 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可标注见各图。
